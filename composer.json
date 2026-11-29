@@ -1,0 +1,33 @@
+{
+    "name": "dans6225/passkey-worx",
+    "description": "Framework-agnostic passkey (WebAuthn) sign-in for PHP apps: ceremony logic, storage contracts and a small browser client.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "passkey",
+        "webauthn",
+        "fido2",
+        "passwordless",
+        "authentication"
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-openssl": "*",
+        "web-auth/webauthn-lib": "^5.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "PasskeyWorx\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PasskeyWorx\\Tests\\": "tests/unit/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

@@ -1,0 +1,7 @@
+/vendor/
+/.env
+/.phpunit.result.cache
+/.idea/
+/.junie/
+/.claude/
+/composer.lock
